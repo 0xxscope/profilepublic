@@ -13,9 +13,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/main-DHoFobCa.js"></script>
+  <script type="module" crossorigin src="./assets/main-CVu0QL6T.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/data-CyZIe3Yc.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-DKcmQ1QC.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-RsmM5ieP.css">
 </head>
 <body class="is-loading">
   <canvas class="stage" data-stage aria-hidden="true"></canvas>
@@ -35,17 +35,22 @@
     <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c1.6 9.5 5.6 14 15 16-9.4 2-13.4 6.5-15 16-1.6-9.5-5.6-14-15-16 9.4-2 13.4-6.5 15-16z"/></svg>
     <span>YIGE<b>STUDIO</b></span>
   </a>
-  <nav class="pill" aria-label="Main">
-    <button type="button" data-jump="work" data-i18n="nav_work">Work</button>
-    <svg class="pill__wave" viewBox="0 0 80 20" aria-hidden="true"><path d="M2 10 C 14 2, 26 18, 40 10 S 66 2, 78 10"/></svg>
-    <button type="button" data-jump="1" data-i18n="nav_contact">Contact</button>
-  </nav>
-  <div class="deck" aria-label="Projects">
-    <button type="button" class="deck__btn" data-step="-1" aria-label="Previous project">&lt;&lt;</button>
-    <div class="deck__ticker"><span data-ticker></span><span data-ticker-2></span></div>
-    <button type="button" class="deck__btn" data-step="1" aria-label="Next project">&gt;&gt;</button>
+  <div class="dock">
+    <div class="dock__row">
+      <a class="dock__v2" href="./v2/"><i></i><span data-i18n="v2">Editions</span> ↗</a>
+      <button class="lang" type="button" data-lang-toggle aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="zh">中</span></button>
+      <nav class="pill" aria-label="Main">
+        <button type="button" data-jump="work" data-i18n="nav_work">Work</button>
+        <svg class="pill__wave" viewBox="0 0 80 20" aria-hidden="true"><path d="M2 10 C 14 2, 26 18, 40 10 S 66 2, 78 10"/></svg>
+        <button type="button" data-jump="1" data-i18n="nav_contact">Contact</button>
+      </nav>
+    </div>
+    <div class="deck" aria-label="Projects">
+      <button type="button" class="deck__btn" data-step="-1" aria-label="Previous project">‹</button>
+      <p class="deck__now"><b data-deck-no>01 / 06</b><span data-deck-name></span></p>
+      <button type="button" class="deck__btn" data-step="1" aria-label="Next project">›</button>
+    </div>
   </div>
-  <button class="lang" type="button" data-lang-toggle aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="zh">中</span></button>
 
   <!-- Chapters over the world -->
   <main id="top" class="chapters">
@@ -85,6 +90,7 @@
   <!-- Terminal -->
   <aside class="term" aria-label="Quick questions">
     <div class="term__log" data-log aria-live="polite"></div>
+    <div class="term__opts" data-opts></div>
     <form class="term__form" data-ask>
       <label class="visually-hidden" for="Ask" data-i18n="ask_label">Ask about my work</label>
       <input id="Ask" class="term__input" type="text" maxlength="100" autocomplete="off" data-i18n-placeholder="ask_ph" placeholder="Ask me anything...">
