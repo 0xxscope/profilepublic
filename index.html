@@ -2,185 +2,96 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>YIGESTUDIO — Independent designer & developer of Shopify storefronts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YIGESTUDIO — Independent designer & developer of storefronts</title>
   <meta name="description" content="YIGESTUDIO is an independent design and engineering studio. I design Shopify storefronts from a blank page and build them myself: brand, interface, motion and code.">
-  <meta property="og:title" content="YIGESTUDIO — Design and code for Shopify storefronts">
+  <meta property="og:title" content="YIGESTUDIO — Design and code for storefronts that move">
   <meta property="og:description" content="Storefronts designed from a blank page and engineered by the same hands: brand, interface, motion and code.">
   <meta property="og:image" content="./shots/petal-cover.webp">
-  <meta name="theme-color" content="#0B0B0C">
+  <meta name="theme-color" content="#050409">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141210'/%3E%3Cpath d='M32 12c2 12 7 18 20 20-13 2-18 8-20 20-2-12-7-18-20-20 13-2 18-8 20-20z' fill='%23FF5A36'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-BsW2FQqb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DdNqTtfA.css">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/index-B-P4jpDH.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DIQxf7tC.css">
 </head>
 <body class="is-loading">
-  <a class="skip" href="#work" data-i18n="skip">Skip to the work</a>
+  <canvas class="stage" data-stage aria-hidden="true"></canvas>
+  <div class="scroll" data-scroll aria-hidden="true"></div>
 
   <!-- Preloader -->
   <div class="loader" data-loader aria-hidden="true">
-    <div class="loader__name"><span>YIGE</span><span>STUDIO</span></div>
-    <div class="loader__count"><span data-count>000</span></div>
+    <p class="loader__line"><span data-i18n="boot">Booting world</span> <b data-count>000</b></p>
     <div class="loader__bar"><i data-bar></i></div>
   </div>
 
   <!-- Cursor -->
-  <div class="cursor" data-cursor aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><b data-cursor-label></b></span></div>
+  <div class="cursor" data-cursor aria-hidden="true"><span class="cursor__ring"><b data-cursor-label></b></span><span class="cursor__dot"></span></div>
 
-  <header class="nav" data-nav>
-    <a class="logo" href="#top" aria-label="YIGESTUDIO" data-magnetic>
-      <svg class="logo__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c1.6 9.5 5.6 14 15 16-9.4 2-13.4 6.5-15 16-1.6-9.5-5.6-14-15-16 9.4-2 13.4-6.5 15-16z"/></svg>
-      <span>YIGE<b>STUDIO</b></span>
-    </a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="#work" data-roll><span data-i18n="nav_work">Work</span></a>
-      <a href="#about" data-roll><span data-i18n="nav_about">About</span></a>
-      <a href="#services" data-roll><span data-i18n="nav_services">Services</span></a>
-      <a href="#process" data-roll><span data-i18n="nav_process">Process</span></a>
-      <a href="#contact" data-roll><span data-i18n="nav_contact">Contact</span></a>
-    </nav>
-    <div class="nav__end">
-      <span class="nav__status"><span class="dot"></span><span data-i18n="status">Available for projects</span></span>
-      <button class="lang" type="button" data-lang-toggle aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="zh">中</span></button>
-      <a class="nav__x" href="https://x.com/yigestudio" target="_blank" rel="noopener" aria-label="YIGESTUDIO on X" data-magnetic>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>
-      </a>
-    </div>
-  </header>
+  <!-- Top -->
+  <a class="logo" href="#top" data-jump="0" aria-label="YIGESTUDIO">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c1.6 9.5 5.6 14 15 16-9.4 2-13.4 6.5-15 16-1.6-9.5-5.6-14-15-16 9.4-2 13.4-6.5 15-16z"/></svg>
+    <span>YIGE<b>STUDIO</b></span>
+  </a>
+  <nav class="pill" aria-label="Main">
+    <button type="button" data-jump="work" data-i18n="nav_work">Work</button>
+    <svg class="pill__wave" viewBox="0 0 80 20" aria-hidden="true"><path d="M2 10 C 14 2, 26 18, 40 10 S 66 2, 78 10"/></svg>
+    <button type="button" data-jump="1" data-i18n="nav_contact">Contact</button>
+  </nav>
+  <div class="deck" aria-label="Projects">
+    <button type="button" class="deck__btn" data-step="-1" aria-label="Previous project">&lt;&lt;</button>
+    <div class="deck__ticker"><span data-ticker></span><span data-ticker-2></span></div>
+    <button type="button" class="deck__btn" data-step="1" aria-label="Next project">&gt;&gt;</button>
+  </div>
+  <button class="lang" type="button" data-lang-toggle aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="zh">中</span></button>
 
-  <main id="top">
-    <!-- Hero: a live shader field behind split type -->
-    <section class="hero" data-hero>
-      <canvas class="hero__gl" data-gl aria-hidden="true"></canvas>
-      <div class="hero__grain" aria-hidden="true"></div>
-      <div class="hero__inner">
-        <p class="kicker hero__kicker"><span class="kicker__line"></span><span data-i18n="hero_kicker" data-scramble>Independent design &amp; engineering studio</span></p>
-        <h1 class="hero__title">
-          <span class="line" data-split data-i18n="hero_l1">Designer</span>
-          <span class="line line--serif" data-split data-i18n="hero_l2">&amp; developer of</span>
-          <span class="line line--rotate"><span class="rotator" data-rotator></span></span>
-        </h1>
-        <div class="hero__foot">
-          <p class="hero__lede" data-i18n="hero_lede" data-reveal>I design storefronts from a blank page and build them myself — the brand, the interface, the motion and every line of code.</p>
-          <div class="hero__cta" data-reveal>
-            <a class="btn btn--solid" href="#contact" data-magnetic><span data-i18n="cta_custom">Start a project</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="btn" href="#work" data-magnetic><span data-i18n="cta_work">See the work</span></a>
-          </div>
-        </div>
-      </div>
-      <div class="hero__meta" aria-hidden="true">
-        <span data-i18n="hero_meta1">Brand · UI · Motion · Code</span>
-        <span class="hero__scroll"><i></i><span data-i18n="scroll">Scroll</span></span>
-        <span data-clock></span>
-      </div>
+  <!-- Chapters over the world -->
+  <main id="top" class="chapters">
+    <section class="ch ch--intro" data-ch="intro">
+      <p class="ch__kicker"><span class="blinker"></span><span data-i18n="hero_kicker" data-scramble>Independent design &amp; engineering studio</span></p>
+      <h1 class="ch__title"><span data-i18n="hero_l1">Designer &amp; developer of</span><em data-rotator></em></h1>
+      <p class="ch__lede" data-i18n="hero_lede">I design storefronts from a blank page and build them myself — the brand, the interface, the motion and every line of code.</p>
+      <p class="ch__hint"><i></i><span data-i18n="scroll">Scroll to fly through the work</span></p>
     </section>
 
-    <!-- Velocity marquee -->
-    <div class="marquee" aria-hidden="true"><div class="marquee__track" data-marquee></div></div>
-
-    <!-- About: words light up as you read -->
-    <section class="about" id="about">
-      <p class="kicker" data-i18n="about_kicker">About</p>
-      <p class="about__text" data-words data-i18n="about_text">I'm a designer who writes code. Every store I make starts as a blank page — type, colour, layout and motion drawn for one brand — and ends as a real Shopify theme I engineer myself, so nothing gets lost between the design and the build.</p>
-      <ul class="about__facts" role="list" data-i18n-list="about_facts"></ul>
+    <section class="ch ch--work" data-ch="work" aria-live="polite">
+      <p class="cap__no" data-cap-no>01</p>
+      <h2 class="cap__name" data-cap-name></h2>
+      <p class="cap__industry" data-cap-industry></p>
+      <button type="button" class="cap__open" data-cap-open><span data-i18n="open">Open project</span> →</button>
     </section>
 
-    <!-- Work: pinned horizontal gallery -->
-    <section class="work" id="work" data-hscroll>
-      <div class="work__sticky">
-        <div class="work__head">
-          <div>
-            <p class="kicker" data-i18n="work_kicker">Selected work</p>
-            <h2 class="work__title" data-split data-i18n-html="work_title">Stores with <em>a personality</em> each.</h2>
-          </div>
-          <p class="work__text" data-i18n="work_text">Concepts and storefronts I have designed and built for clients across very different trades. A sample — not the whole archive.</p>
-        </div>
-        <div class="work__rail" data-rail>
-          <div class="work__track" data-work></div>
-        </div>
-        <div class="work__progress" aria-hidden="true"><span data-work-count>01</span><i><b data-work-bar></b></i><span data-work-total></span></div>
-      </div>
+    <section class="ch ch--about" data-ch="about">
+      <p class="ch__kicker" data-i18n="caps_kicker">What I do</p>
+      <h2 class="ch__big" data-i18n-html="caps_title">One person, <em>the whole craft.</em></h2>
+      <ol class="skills" data-skills></ol>
     </section>
 
-    <!-- Capabilities -->
-    <section class="caps" id="services">
-      <div class="section-head">
-        <p class="kicker" data-i18n="caps_kicker">What I do</p>
-        <h2 data-split data-i18n-html="caps_title">One person, <em>the whole craft.</em></h2>
-      </div>
-      <div class="caps__grid" data-caps></div>
+    <section class="ch ch--contact" data-ch="contact" id="contact">
+      <p class="ch__kicker" data-i18n="contact_kicker">Let's talk</p>
+      <h2 class="ch__huge" data-i18n="contact_big">Let's build it.</h2>
+      <p class="ch__lede" data-i18n="contact_text">Send me a message on X with a few words about your store — what you sell, who buys it, and whether you'd like a custom design or one of mine.</p>
+      <a class="btn" href="https://x.com/yigestudio" target="_blank" rel="noopener"><span data-i18n="contact_cta">Message @yigestudio</span> ↗</a>
     </section>
 
-    <!-- Code: design that compiles -->
-    <section class="code">
-      <div class="code__copy">
-        <p class="kicker" data-i18n="code_kicker">Design that compiles</p>
-        <h2 data-split data-i18n-html="code_title">I don't hand off <em>a picture.</em></h2>
-        <p data-i18n="code_text" data-reveal>Every design ships as working code: Online Store 2.0 sections your team rearranges in the Shopify editor, product data wired to real fields, motion tuned frame by frame, and checks that pass before anything goes live.</p>
-        <ul class="chips" role="list" data-i18n-list="code_list" data-reveal></ul>
-      </div>
-      <div class="code__win" data-reveal>
-        <div class="code__bar"><i></i><i></i><i></i><span>sections/hero.liquid</span></div>
-        <pre class="code__pre"><code data-type></code><span class="code__caret"></span></pre>
-      </div>
-    </section>
-
-    <!-- Services -->
-    <section class="services">
-      <div class="section-head">
-        <p class="kicker" data-i18n="svc_kicker">Two ways to work with me</p>
-        <h2 data-split data-i18n-html="svc_title">Made for you, or <em>ready today.</em></h2>
-      </div>
-      <div class="svc">
-        <article class="svc__card" data-spot>
-          <span class="svc__tag" data-i18n="svc1_tag">Custom</span>
-          <h3 data-i18n="svc1_title">A store designed and built from scratch</h3>
-          <p data-i18n="svc1_text">Your brand, your products, your customers — a storefront drawn for you alone, from the first sketch to launch day.</p>
-          <ul data-i18n-list="svc1_list"></ul>
-          <a class="btn btn--solid" href="#contact" data-magnetic><span data-i18n="svc1_cta">Tell me about your store</span></a>
-        </article>
-        <article class="svc__card" data-spot>
-          <span class="svc__tag" data-i18n="svc2_tag">Ready-made</span>
-          <h3 data-i18n="svc2_title">Start from one of my designs</h3>
-          <p data-i18n="svc2_text">Pick a design from my work, licensed for your store, installed and set up with your colours, logo, menus and products.</p>
-          <ul data-i18n-list="svc2_list"></ul>
-          <a class="btn" href="#contact" data-magnetic><span data-i18n="svc2_cta">Ask about a design</span></a>
-        </article>
-      </div>
-    </section>
-
-    <!-- Process -->
-    <section class="process" id="process" data-process>
-      <div class="section-head">
-        <p class="kicker" data-i18n="proc_kicker">From blank page to launch</p>
-        <h2 data-split data-i18n-html="proc_title">How a store <em>comes together.</em></h2>
-      </div>
-      <div class="process__body">
-        <svg class="process__line" viewBox="0 0 10 1000" preserveAspectRatio="none" aria-hidden="true"><path d="M5 0 V1000" pathLength="1" data-line/></svg>
-        <ol class="steps" data-steps></ol>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="contact" id="contact">
-      <p class="kicker" data-i18n="contact_kicker">Let's talk</p>
-      <h2 class="contact__title" data-magnet-text data-i18n="contact_big">Let's build it.</h2>
-      <p class="contact__text" data-i18n="contact_text" data-reveal>Send me a message on X with a few words about your store — what you sell, who buys it, and whether you'd like a custom design or one of mine.</p>
-      <a class="btn btn--solid btn--big" href="https://x.com/yigestudio" target="_blank" rel="noopener" data-magnetic data-reveal>
-        <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>
-        <span data-i18n="contact_cta">Message @yigestudio</span>
-      </a>
+    <!-- Work for screen readers and for browsers without WebGL -->
+    <section class="plain" data-plain>
+      <h2 data-i18n="work_kicker">Selected work</h2>
+      <ul data-plain-list></ul>
     </section>
   </main>
 
-  <footer class="foot">
-    <span class="foot__logo">YIGE<b>STUDIO</b></span>
-    <span data-i18n="foot_line">Storefronts, designed and engineered.</span>
-    <a href="https://x.com/yigestudio" target="_blank" rel="noopener">x.com/yigestudio</a>
-    <span class="foot__copy">© <span data-year></span> YIGESTUDIO</span>
-  </footer>
+  <!-- Terminal -->
+  <aside class="term" aria-label="Quick questions">
+    <div class="term__log" data-log aria-live="polite"></div>
+    <form class="term__form" data-ask>
+      <label class="visually-hidden" for="Ask" data-i18n="ask_label">Ask about my work</label>
+      <input id="Ask" class="term__input" type="text" maxlength="100" autocomplete="off" data-i18n-placeholder="ask_ph" placeholder="Ask me anything...">
+    </form>
+  </aside>
+
+  <footer class="hud" aria-hidden="true"><span data-progress>000</span><span data-clock></span></footer>
 
   <!-- Project details -->
   <dialog class="detail" data-detail aria-labelledby="DetailTitle">
