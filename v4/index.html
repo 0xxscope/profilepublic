@@ -8,87 +8,56 @@
   <meta property="og:title" content="YIGESTUDIO — Shopify stores, designed and built from scratch">
   <meta property="og:description" content="Original Shopify themes with free Judge.me reviews, or a store made just for you.">
   <meta property="og:image" content="../shots/steep-cover.webp">
-  <meta name="theme-color" content="#F3F0E9">
+  <meta name="theme-color" content="#D3CCB8">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23F3F0E9'/%3E%3Cg fill='none' stroke='%231E1D1B' stroke-width='3'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="../assets/v4-DQpZXMmj.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@300;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../assets/v4-D2-FlfKn.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="../assets/data-BMOD-H31.js">
-  <link rel="stylesheet" crossorigin href="../assets/v4-CuJFbp7y.css">
+  <link rel="stylesheet" crossorigin href="../assets/v4-BfuqBmjl.css">
 </head>
 <body>
-
-  <div class="cursor" data-cursor aria-hidden="true"><span data-cursor-label></span></div>
 
   <header class="hd" data-hd>
     <a class="hd__logo" href="#top" aria-label="YIGESTUDIO, back to top">
       <svg class="ymark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38"/></svg>
       <span class="wide">YIGESTUDIO</span>
     </a>
+    <nav class="hd__nav" aria-label="Sections" data-nav></nav>
     <div class="hd__end">
       <nav class="vers wide" aria-label="Site version">
         <a href="../v1/" data-leave title="V1 · Classic">01</a><a href="../" data-leave title="V2 · Editions">02</a><a href="../v3/" data-leave title="V3 · Bento">03</a><a href="./" aria-current="page" title="V4 · Garden">04</a>
       </nav>
       <button class="lang wide" type="button" data-lang-toggle aria-label="Switch language / 切换语言"><span data-l="en">EN</span><span data-l="zh">中</span></button>
-      <button class="burger" type="button" data-menu-toggle aria-expanded="false" aria-controls="Menu" aria-label="Menu">
-        <span class="burger__g"><i></i><i></i></span><span class="burger__g"><i></i><i></i><i></i></span>
-      </button>
     </div>
   </header>
 
-  <!-- Menu -->
-  <div class="menu" id="Menu" data-menu hidden>
-    <div class="menu__bg" data-menu-bg aria-hidden="true"></div>
-    <nav class="menu__list" aria-label="Main"><ul data-menu-list></ul></nav>
-    <div class="menu__side">
-      <div class="menu__vers">
-        <p class="label wide"><span class="dot" aria-hidden="true"></span><span data-i18n="versions">Versions</span></p>
-        <ul data-vers-list></ul>
-      </div>
-      <p class="menu__desc" data-i18n="menu_desc"></p>
-      <a class="menu__x" href="https://x.com/yigestudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>@yigestudio</a>
-    </div>
-  </div>
-
   <main id="top">
-    <!-- Hero: the name written in bundles of raked lines; it draws in, and winds back as you scroll -->
+    <!-- Hero: the name raked into sand; ink spreads over it as you scroll -->
     <div class="hero-wrap" data-hero-wrap>
-    <section class="hero" data-hero aria-labelledby="HeroTitle">
-      <svg class="hero__bg" data-meander viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
-      <h1 class="visually-hidden" id="HeroTitle">YIGESTUDIO</h1>
-      <div class="hero__mark"><svg data-wordmark aria-hidden="true"></svg></div>
-      <div class="hero__pill">
-        <p class="hero__cap wide" aria-hidden="true">YIGESTUDIO</p>
-        <button class="hero__reel" type="button" data-reel data-cursor-text="View" aria-label="Open the theme shown"></button>
-        <p class="hero__cap wide" data-reel-name aria-live="polite"></p>
-      </div>
-      <div class="hero__copy">
-        <p class="hero__tag" data-i18n="hero_title"></p>
-        <p class="hero__sub" data-i18n="hero_sub"></p>
-        <p class="hero__alt" data-alt="hero_sub"></p>
-      </div>
-      <div class="hero__now">
-        <p class="label wide" data-now>(now)</p>
-        <p class="ticker"><span data-ticker></span></p>
-      </div>
-      <canvas class="hero__ink" data-hero-ink aria-hidden="true"></canvas>
-    </section>
+      <section class="hero" data-hero aria-labelledby="HeroTitle">
+        <canvas class="hero__sand" data-hero-sand aria-hidden="true"></canvas>
+        <h1 class="visually-hidden" id="HeroTitle">YIGESTUDIO</h1>
+        <div class="hero__copy">
+          <p class="hero__tag" data-split data-i18n="hero_title"></p>
+          <p class="hero__sub" data-reveal data-i18n="hero_sub"></p>
+        </div>
+        <p class="hero__cue wide" data-reveal aria-hidden="true"><span data-i18n="scroll"></span><i></i></p>
+        <canvas class="hero__ink" data-hero-ink aria-hidden="true"></canvas>
+      </section>
     </div>
 
-    <!-- Concept: ink-wash dark -->
+    <!-- Concept: on ink -->
     <section class="concept" id="concept" data-dark>
       <div class="ink" aria-hidden="true">
         <svg preserveAspectRatio="none" viewBox="0 0 1200 800"><filter id="Ink" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".0035 .006" numOctaves="5" seed="7"/><feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 -1.6 .95"/></filter><rect width="1200" height="800" filter="url(#Ink)"/></svg>
       </div>
       <div class="concept__in">
-        <p class="label wide" data-reveal><span class="dot" aria-hidden="true"></span><span data-i18n="nav_concept">Concept</span></p>
+        <p class="label wide" data-reveal data-i18n="nav_concept"></p>
         <h2 class="concept__title" data-split data-i18n="concept_title"></h2>
-        <div class="concept__body" data-reveal>
-          <p data-i18n="concept_text"></p>
-          <p class="alt" data-alt="concept_text"></p>
-        </div>
+        <p class="concept__body" data-reveal data-i18n="concept_text"></p>
         <ul class="concept__facts" data-facts data-reveal></ul>
       </div>
     </section>
@@ -96,54 +65,41 @@
     <!-- Work: the themes are stones on raked sand -->
     <section class="garden" id="work" data-garden aria-labelledby="WorkTitle">
       <canvas class="garden__sand" data-sand aria-hidden="true"></canvas>
-      <ul class="garden__stones" data-stones></ul>
-      <div class="garden__copy">
-        <h2 class="label wide" id="WorkTitle"><span class="dot" aria-hidden="true"></span><span data-i18n="nav_work">Work</span> <span data-count></span></h2>
+      <div class="garden__head">
+        <h2 class="label wide" id="WorkTitle"><span data-i18n="nav_work"></span> <span data-count></span></h2>
         <p class="garden__title" data-split data-i18n="work_title"></p>
-        <p class="garden__sub" data-i18n="garden_sub"></p>
       </div>
-    </section>
-
-    <!-- Work index -->
-    <section class="index" aria-label="Work index">
-      <div class="table" role="list" data-table></div>
-      <p class="index__note" data-i18n="note"></p>
-      <div class="peek" data-peek aria-hidden="true"><img alt="" data-peek-img></div>
+      <ul class="garden__stones" data-stones></ul>
+      <p class="garden__note" data-i18n="note"></p>
     </section>
 
     <!-- Services -->
     <section class="ways" id="services" aria-labelledby="WaysTitle">
-      <div class="sec-head">
-        <h2 class="label wide" id="WaysTitle"><span class="dot" aria-hidden="true"></span><span data-i18n="nav_services">Services</span></h2>
-        <p class="sec-head__big" data-split data-i18n="svc_title"></p>
-      </div>
-      <div class="ways__grid" data-ways></div>
-      <ol class="steps" data-steps></ol>
+      <h2 class="label wide" id="WaysTitle" data-i18n="nav_services"></h2>
+      <p class="ways__title" data-split data-i18n="svc_title"></p>
+      <div class="ways__cols" data-ways></div>
     </section>
 
-    <!-- Contact -->
+    <!-- Contact: on ink -->
     <section class="contact" id="contact" data-dark aria-labelledby="ContactTitle">
       <div class="ink ink--b" aria-hidden="true">
         <svg preserveAspectRatio="none" viewBox="0 0 1200 800"><filter id="Ink2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".004 .009" numOctaves="5" seed="21"/><feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 -1.6 .9"/></filter><rect width="1200" height="800" filter="url(#Ink2)"/></svg>
       </div>
-      <p class="label wide"><span class="dot" aria-hidden="true"></span><span data-i18n="nav_contact">Contact</span></p>
-      <h2 class="contact__top" id="ContactTitle" data-split data-i18n="contact_top"></h2>
-      <a class="contact__go" href="https://x.com/yigestudio" target="_blank" rel="noopener" data-cursor-text="X">
+      <h2 class="contact__title" id="ContactTitle" data-split data-i18n="contact_top"></h2>
+      <a class="contact__go" href="https://x.com/yigestudio" target="_blank" rel="noopener" data-reveal>
         <span class="contact__rings" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="contact__cta wide" data-i18n="contact_cta"></span>
+        <span class="contact__cta" data-i18n="contact_cta"></span>
       </a>
-      <div class="marquee wide" aria-hidden="true"><div class="marquee__in" data-marquee></div></div>
       <footer class="foot">
         <span>© <span data-year></span> YIGESTUDIO</span>
-        <span data-i18n="contact_bot"></span>
-        <a href="#top" class="wide" data-i18n="back_top">Back to top</a>
+        <a href="#top" class="wide" data-i18n="back_top"></a>
       </footer>
     </section>
   </main>
 
   <!-- Project sheet -->
   <dialog class="sheet" data-sheet aria-labelledby="SheetTitle">
-    <button class="sheet__close wide" type="button" data-sheet-close>Close</button>
+    <button class="sheet__close wide" type="button" data-sheet-close></button>
     <div class="sheet__body" data-sheet-body></div>
   </dialog>
 
