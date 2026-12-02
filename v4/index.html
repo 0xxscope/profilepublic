@@ -13,10 +13,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@300;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="../assets/v4-zosvj3my.js"></script>
+  <script type="module" crossorigin src="../assets/v4-HcMtvP-V.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="../assets/data-BMOD-H31.js">
-  <link rel="stylesheet" crossorigin href="../assets/v4-Cz9WnfTv.css">
+  <link rel="stylesheet" crossorigin href="../assets/v4-DHLlgOPi.css">
 </head>
 <body>
 
@@ -54,11 +54,17 @@
       <div class="ink" aria-hidden="true">
         <svg preserveAspectRatio="none" viewBox="0 0 1200 800"><filter id="Ink" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".0035 .006" numOctaves="5" seed="7"/><feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 -1.6 .95"/></filter><rect width="1200" height="800" filter="url(#Ink)"/></svg>
       </div>
+      <!-- A hairline frame with inward-curved corners draws itself in as the section scrolls up -->
+      <svg class="concept__frame" data-frame aria-hidden="true"><path pathLength="1"/></svg>
       <div class="concept__in">
-        <p class="label wide" data-reveal data-i18n="nav_concept"></p>
         <h2 class="concept__title" data-split data-i18n="concept_title"></h2>
         <p class="concept__body" data-reveal data-i18n="concept_text"></p>
         <ul class="concept__facts" data-facts data-reveal></ul>
+      </div>
+      <!-- Desktop: the label and the Chinese text set vertically on the right -->
+      <div class="concept__side" data-reveal>
+        <p class="concept__label wide" data-i18n="nav_concept"></p>
+        <p class="concept__tate" lang="zh-CN" data-tate></p>
       </div>
     </section>
 
