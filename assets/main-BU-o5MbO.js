@@ -80,7 +80,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";import{_ as Ft}from"./preload-helpe
     <div class="contact" data-reveal>
       <p class="kicker"><span class="mono">IV</span> ${t.contact_kicker}</p>
       <h2 class="huge" data-split data-lean>${t.contact_big}</h2>
-      <p class="serif dropcap">${t.contact_text}</p>
+      <p class="contact__text">${t.contact_text}</p>
       <a class="btn btn--solid btn--big" href="${gt}" target="_blank" rel="noopener">${t.contact_cta} ↗</a>
     </div>
     <footer class="foot"><span>© ${new Date().getFullYear()} YIGESTUDIO</span><span>${t.note}</span><span class="mono">— ${t.end} —</span></footer>
