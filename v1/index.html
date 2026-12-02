@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YIGESTUDIO — Independent designer & developer of storefronts</title>
+  <meta name="description" content="YIGESTUDIO is an independent design and engineering studio. I design Shopify storefronts from a blank page and build them myself: brand, interface, motion and code.">
+  <meta property="og:title" content="YIGESTUDIO — Design and code for storefronts that move">
+  <meta property="og:description" content="Storefronts designed from a blank page and engineered by the same hands: brand, interface, motion and code.">
+  <meta property="og:image" content="../shots/petal-cover.webp">
+  <meta name="theme-color" content="#050409">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fafaf8'/%3E%3Cg fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='miter'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../assets/v1-DUTv7VHP.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/data-BeW0QzFU.js">
+  <link rel="modulepreload" crossorigin href="../assets/preload-helper-C1FmrZbK.js">
+  <link rel="stylesheet" crossorigin href="../assets/v1--mJeWGnU.css">
+</head>
+<body class="is-loading">
+  <canvas class="stage" data-stage aria-hidden="true"></canvas>
+  <div class="scroll" data-scroll aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div class="loader" data-loader aria-hidden="true">
+    <svg class="loader__mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" pathLength="1"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38" pathLength="1" stroke-linecap="butt"/></svg>
+    <p class="loader__line"><span data-i18n="boot">Booting world</span> <b data-count>000</b></p>
+    <div class="loader__bar"><i data-bar></i></div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" data-cursor aria-hidden="true"><span class="cursor__ring"><b data-cursor-label></b></span><span class="cursor__dot"></span></div>
+
+  <!-- Top -->
+  <a class="logo" href="#top" data-jump="0" aria-label="YIGESTUDIO">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" pathLength="1"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38" pathLength="1" stroke-linecap="butt"/></svg>
+    <span>YIGE<b>STUDIO</b></span>
+  </a>
+  <div class="dock">
+    <div class="dock__row">
+      <nav class="dock__vers" aria-label="Site version"><a href="./" aria-current="page" title="V1 · Classic">V1</a><a href="../" title="V2 · Editions">V2</a><a href="../v3/" title="V3 · Bento">V3</a></nav>
+      <button class="lang" type="button" data-lang-toggle aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="zh">中</span></button>
+      <nav class="pill" aria-label="Main">
+        <button type="button" data-jump="work" data-i18n="nav_work">Work</button>
+        <svg class="pill__wave" viewBox="0 0 80 20" aria-hidden="true"><path d="M2 10 C 14 2, 26 18, 40 10 S 66 2, 78 10"/></svg>
+        <button type="button" data-jump="1" data-i18n="nav_contact">Contact</button>
+      </nav>
+    </div>
+    <div class="deck" aria-label="Projects">
+      <button type="button" class="deck__btn" data-step="-1" aria-label="Previous project">‹</button>
+      <p class="deck__now"><b data-deck-no>01 / 06</b><span data-deck-name></span></p>
+      <button type="button" class="deck__btn" data-step="1" aria-label="Next project">›</button>
+    </div>
+  </div>
+
+  <!-- Chapters over the world -->
+  <main id="top" class="chapters">
+    <section class="ch ch--intro" data-ch="intro">
+      <p class="ch__kicker"><span class="blinker"></span><span data-i18n="hero_kicker" data-scramble>Independent design &amp; engineering studio</span></p>
+      <h1 class="ch__title"><span data-i18n="hero_l1">Designer &amp; developer of</span><em data-rotator></em></h1>
+      <p class="ch__lede" data-i18n="hero_lede">I design storefronts from a blank page and build them myself — the brand, the interface, the motion and every line of code.</p>
+    </section>
+
+    <section class="ch ch--work" data-ch="work" aria-live="polite">
+      <p class="cap__no" data-cap-no>01</p>
+      <h2 class="cap__name" data-cap-name></h2>
+      <p class="cap__industry" data-cap-industry></p>
+      <button type="button" class="cap__open" data-cap-open><span data-i18n="open">Open project</span> →</button>
+    </section>
+
+    <section class="ch ch--about" data-ch="about">
+      <p class="ch__kicker" data-i18n="caps_kicker">What I do</p>
+      <h2 class="ch__big" data-i18n-html="caps_title">One person, <em>the whole craft.</em></h2>
+      <ol class="skills" data-skills></ol>
+    </section>
+
+    <section class="ch ch--contact" data-ch="contact" id="contact">
+      <p class="ch__kicker" data-i18n="contact_kicker">Let's talk</p>
+      <h2 class="ch__huge" data-i18n="contact_big">Let's build it.</h2>
+      <p class="ch__lede" data-i18n="contact_text">Send me a message on X with a few words about your store — what you sell, who buys it, and whether you'd like a custom design or one of mine.</p>
+      <a class="btn" href="https://x.com/yigestudio" target="_blank" rel="noopener"><span data-i18n="contact_cta">Message @yigestudio</span> ↗</a>
+    </section>
+
+    <!-- Work for screen readers and for browsers without WebGL -->
+    <section class="plain" data-plain>
+      <h2 data-i18n="work_kicker">Selected work</h2>
+      <ul data-plain-list></ul>
+    </section>
+  </main>
+
+  <!-- Terminal -->
+  <aside class="term" aria-label="Quick questions">
+    <div class="term__log" data-log aria-live="polite"></div>
+    <div class="term__opts" data-opts></div>
+    <form class="term__form" data-ask>
+      <label class="visually-hidden" for="Ask" data-i18n="ask_label">Ask about my work</label>
+      <input id="Ask" class="term__input" type="text" maxlength="100" autocomplete="off" data-i18n-placeholder="ask_ph" placeholder="Ask me anything...">
+    </form>
+  </aside>
+
+  <p class="hint" aria-hidden="true"><i></i><span data-i18n="scroll">Scroll to fly through the work</span></p>
+  <footer class="hud" aria-hidden="true"><span data-progress>000</span><span data-clock></span></footer>
+
+  <!-- Project details -->
+  <dialog class="detail" data-detail aria-labelledby="DetailTitle">
+    <div class="detail__inner">
+      <button class="detail__close" type="button" data-detail-close aria-label="Close">×</button>
+      <div class="detail__body" data-detail-body></div>
+    </div>
+  </dialog>
+
+</body>
+</html>
