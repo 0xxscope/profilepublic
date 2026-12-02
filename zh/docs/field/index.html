@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Field 指南 — YIGESTUDIO 主题</title>
+  <meta name="description" content="设置 YIGESTUDIO 户外装备主题 Field：风景首屏、品类分区、分标签商品、IGT 厨房规划器和规格铭牌。">
+  <meta property="og:title" content="Field 指南 — YIGESTUDIO 主题">
+  <meta property="og:description" content="设置 YIGESTUDIO 户外装备主题 Field：风景首屏、品类分区、分标签商品、IGT 厨房规划器和规格铭牌。">
+  <meta property="og:image" content="../../../shots/field-cover.webp">
+  <link rel="alternate" hreflang="en" href="https://0xxscope.github.io/profilepublic/docs/field/">
+  <link rel="alternate" hreflang="zh-CN" href="https://0xxscope.github.io/profilepublic/zh/docs/field/">
+  <meta name="theme-color" content="#E4E1D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fafaf8'/%3E%3Cg fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='miter'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../../../assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="../../../assets/pages-BqPkSBi7.js"></script>
+  <link rel="stylesheet" crossorigin href="../../../assets/pages-CBiBiqNF.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar">
+    <a class="logo" href="../../../zh/" aria-label="YIGESTUDIO 首页">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38"/></svg>
+      <span>YIGE<b>STUDIO</b></span>
+    </a>
+    <nav aria-label="Site"><a href="../../../zh/">作品</a><a href="../../../zh/docs/" aria-current="page">文档</a><a href="../../../zh/support/?theme=field">支持</a><a class="lang" href="../../../docs/field/" hreflang="en" lang="en">EN</a></nav>
+  </header>
+
+  <main id="main">
+    <div class="head">
+      <p class="kicker"><b>●</b> 文档 › Field</p>
+      <h1 class="title">Field，<em>为户外而生</em></h1>
+      <p class="lede">为户外装备打造的主题：石色页面上的白色商品底板、像装备铭牌一样排布的规格、会绘出黎明风景的首屏，以及组合式露营厨房的规划器。</p>
+    </div>
+
+    <div class="page">
+      <aside class="toc" aria-label="本页内容">
+        <p>本页内容</p>
+        <ol>
+          <li><a href="#setup">第一步</a></li>
+          <li><a href="#hero">Hero with product（首屏）</a></li>
+          <li><a href="#homepage">首页板块</a></li>
+          <li><a href="#igt">IGT 厨房规划器</a></li>
+          <li><a href="#fields">商品字段</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ol>
+      </aside>
+
+      <div class="doc">
+        <section id="setup">
+          <h2>第一步</h2>
+          <p>先阅读<a href="../../../zh/docs/">快速上手</a>，了解安装、配色和目录菜单。然后针对 Field：</p>
+          <ol>
+          <li><b>目录菜单：</b>顶层是大类，下面是分类。<b>Departments</b> 和 <b>Products with tabs</b> 板块会据此自动填充。</li>
+          <li><b>图片：</b>使用纯白底的商品图，Field 会把它们放在白色底板上展示。</li>
+          <li><b>商品字段：</b>下方的户外字段，以及用于铭牌的 <code>specs.table</code>。</li>
+          </ol>
+          <div class="note"><p>Field 自己的板块在编辑器中只有英文名称，下文直接使用编辑器里显示的名称。</p></div>
+        </section>
+
+        <section id="hero">
+          <h2>Hero with product（首屏）</h2>
+          <p>一幅通栏风景：你的 <b>Background photo</b>（背景照片），没有照片时则是手绘的黎明景色：天空、太阳、山脊和树林。标题位于天空中；一件主推商品以白色底板和规格铭牌漂浮在右侧，更多商品排在山脚。</p>
+          <ul>
+          <li><b>Product</b>、<b>Product image number</b>：主推商品及其图片序号。未选择时自动显示最新商品。</li>
+          <li><b>Products under it</b>：底部的一排商品，默认是接下来最新的几件。</li>
+          <li><b>Small label</b>、<b>Heading</b>、<b>Text</b> 以及两个按钮。</li>
+          </ul>
+        </section>
+
+        <section id="homepage">
+          <h2>首页板块</h2>
+          <div class="table-wrap"><table>
+          <thead><tr><th>板块</th><th>内容</th></tr></thead>
+          <tbody>
+          <tr><td><b>Departments</b></td><td>每个大类一个白底卡片，显示商品数量和一行“包含什么”。没有 <b>Department</b> 区块时，卡片来自目录菜单：顶层系列，其下的分类作为“包含什么”。</td></tr>
+          <tr><td><b>Products with tabs</b></td><td>先是“全部”标签页（默认为全部商品系列），然后目录菜单中每个大类一个标签页，新增大类无需编辑页面。勾选 <b>Newest first</b> 则每个标签页显示最新商品。添加 <b>Tab</b> 区块可自行指定标签页。</td></tr>
+          <tr><td><b>IGT kitchen planner</b></td><td>顾客搭配组合式露营厨房：选择框架，添加仍放得下的模块，一次把整套加入购物袋（见下文）。</td></tr>
+          </tbody>
+          </table></div>
+        </section>
+
+        <section id="igt">
+          <h2>IGT 厨房规划器</h2>
+          <p>框架和模块都是普通商品，在板块的 <b>Frames</b> 和 <b>Modules</b> 设置中选择。各自的尺寸来自商品字段 <code>outdoor.igt_units</code>：</p>
+          <ul>
+          <li><b>框架：</b>能容纳多少单位，例如 <code>3</code>。</li>
+          <li><b>模块：</b>占用多少单位，例如 <code>0.5</code>、<code>1</code> 或 <code>2</code>。</li>
+          </ul>
+          <p>规划器只会提供在所选框架中还放得下的模块。</p>
+        </section>
+
+        <section id="fields">
+          <h2>商品字段</h2>
+          <p>除了<a href="../../../zh/docs/#fields">通用商品字段</a>（<code>specs.table</code> 的各行会成为铭牌），Field 还读取以下户外字段。请在 <span class="path">设置 › 自定义数据 › 产品 › 添加定义</span> 中按下表的命名空间和键创建。</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>命名空间与键</th><th>类型</th><th>显示为</th></tr></thead>
+          <tbody>
+          <tr><td><code>outdoor.best_use</code></td><td>单行文本列表</td><td>适用场景：适合的活动或环境</td></tr>
+          <tr><td><code>outdoor.use_with</code></td><td>单行文本列表</td><td>搭配使用：相关商品的名称</td></tr>
+          <tr><td><code>outdoor.manual</code></td><td>单行文本</td><td>说明书编号</td></tr>
+          <tr><td><code>outdoor.specs_text</code></td><td>多行文本</td><td>放不进规格表的规格</td></tr>
+          <tr><td><code>outdoor.igt_units</code></td><td>小数</td><td>IGT 单位，供厨房规划器读取</td></tr>
+          </tbody>
+          </table></div>
+          <p>在商品页上，<b>规格速览</b>区块在上方显示规格表的关键行，<b>规格</b>区块显示完整铭牌和详情。Field 不会显示空的规格段落。</p>
+        </section>
+
+        <section id="faq">
+          <h2>常见问题</h2>
+          <h3>首屏显示的是手绘画而不是我的照片。</h3>
+          <p>这是未选择 <b>Background photo</b> 时的默认效果，在板块中选择一张照片即可。</p>
+          <h3>某个模块没有出现在规划器中。</h3>
+          <p>检查它是否已在 <b>Modules</b> 中选中、是否填写了 <code>outdoor.igt_units</code>，以及是否放得进框架剩余的单位。</p>
+          <p>其他问题？<a href="../../../zh/support/?theme=field">提交支持请求</a>。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© YIGESTUDIO</span>
+    <span><a href="../../../zh/docs/">全部文档</a> · <a href="../../../zh/support/">支持</a> · <a href="https://x.com/yigestudio" target="_blank" rel="noopener">X @yigestudio</a></span>
+  </footer>
+</body>
+</html>

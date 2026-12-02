@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PawPal 指南 — YIGESTUDIO 主题</title>
+  <meta name="description" content="设置 YIGESTUDIO 宠物定制肖像主题 PawPal：前后对比首屏、风格画廊、商品标签页，以及定制商品的照片上传。">
+  <meta property="og:title" content="PawPal 指南 — YIGESTUDIO 主题">
+  <meta property="og:description" content="设置 YIGESTUDIO 宠物定制肖像主题 PawPal：前后对比首屏、风格画廊、商品标签页，以及定制商品的照片上传。">
+  <meta property="og:image" content="../../../shots/pawpal-cover.webp">
+  <link rel="alternate" hreflang="en" href="https://0xxscope.github.io/profilepublic/docs/pawpal/">
+  <link rel="alternate" hreflang="zh-CN" href="https://0xxscope.github.io/profilepublic/zh/docs/pawpal/">
+  <meta name="theme-color" content="#E4E1D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fafaf8'/%3E%3Cg fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='miter'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../../../assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="../../../assets/pages-BqPkSBi7.js"></script>
+  <link rel="stylesheet" crossorigin href="../../../assets/pages-CBiBiqNF.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar">
+    <a class="logo" href="../../../zh/" aria-label="YIGESTUDIO 首页">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38"/></svg>
+      <span>YIGE<b>STUDIO</b></span>
+    </a>
+    <nav aria-label="Site"><a href="../../../zh/">作品</a><a href="../../../zh/docs/" aria-current="page">文档</a><a href="../../../zh/support/?theme=pawpal">支持</a><a class="lang" href="../../../docs/pawpal/" hreflang="en" lang="en">EN</a></nav>
+  </header>
+
+  <main id="main">
+    <div class="head">
+      <p class="kicker"><b>●</b> 文档 › PawPal</p>
+      <h1 class="title">PawPal，<em>为定制而生</em></h1>
+      <p class="lede">为定制商品（例如宠物肖像）打造的温暖友好的主题：前后对比首屏、风格画廊、制作流程介绍，以及让顾客上传照片的商品页。</p>
+    </div>
+
+    <div class="page">
+      <aside class="toc" aria-label="本页内容">
+        <p>本页内容</p>
+        <ol>
+          <li><a href="#setup">第一步</a></li>
+          <li><a href="#hero">首屏横幅</a></li>
+          <li><a href="#homepage">首页板块</a></li>
+          <li><a href="#upload">照片上传</a></li>
+          <li><a href="#fields">商品字段</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ol>
+      </aside>
+
+      <div class="doc">
+        <section id="setup">
+          <h2>第一步</h2>
+          <p>先阅读<a href="../../../zh/docs/">快速上手</a>，了解安装、配色和目录菜单。然后针对 PawPal：</p>
+          <ol>
+          <li><b>风格：</b>为商品设置一个风格选项（例如 <code>Style</code>），每个风格配一张图片。风格画廊和商品标签页会据此生成卡片。</li>
+          <li><b>照片上传：</b>在商品页添加<b>照片上传</b>区块（见下文）。</li>
+          <li><b>首页：</b>先设置首屏的前后对比图，再设置下方各板块。</li>
+          </ol>
+        </section>
+
+        <section id="hero">
+          <h2>首屏横幅</h2>
+          <p>首页的开场，支持三种媒体：</p>
+          <ul>
+          <li><b>一张图片</b>或商品图片。</li>
+          <li><b>前后对比：</b><b>前图</b>（原始照片）和<b>后图</b>（成品），中间有滑块，并可分别设置标签。</li>
+          <li><b>浮动照片卡片：</b>环绕主图，来自商品图片或自选图片。</li>
+          </ul>
+          <p>可添加小标签、标题、文字和两个按钮，以及可选的点状背景纹理。</p>
+        </section>
+
+        <section id="homepage">
+          <h2>首页板块</h2>
+          <div class="table-wrap"><table>
+          <thead><tr><th>板块</th><th>内容</th></tr></thead>
+          <tbody>
+          <tr><td><b>滚动字幕</b></td><td>一排完成作品（来自所选商品的图片或<b>附加图片</b>）和一条文字带。鼠标悬停时暂停。</td></tr>
+          <tr><td><b>商品标签页</b></td><td>两种标签页：<b>商品风格</b>为商品风格选项的每个值生成一张卡片（基于变体），新增风格会自动出现；<b>系列</b>显示该系列的商品。</td></tr>
+          <tr><td><b>商品聚焦</b></td><td>以专题卡片展示一件商品，适合新品或畅销品。商品不可售时自动隐藏。</td></tr>
+          <tr><td><b>使用流程</b></td><td>带编号的<b>步骤</b>区块，每步一张图，介绍订单如何制作。</td></tr>
+          <tr><td><b>风格画廊</b></td><td>每个<b>风格</b>一张卡片；图片取自所选商品的图片，页面与商品始终同步。</td></tr>
+          <tr><td><b>信任栏</b></td><td>简短的<b>条目</b>，各带图标。只写店铺真实提供的内容。</td></tr>
+          <tr><td><b>常见问题</b>、<b>图文</b>、<b>邮件订阅</b></td><td>问答、图文介绍和邮件订阅。</td></tr>
+          </tbody>
+          </table></div>
+          <div class="note"><p>评价板块只展示真实评价：<b>评价墙</b>显示你录入的评价；安装 Judge.me 应用后可用 <b>Judge.me 评价墙</b>。</p></div>
+        </section>
+
+        <section id="upload">
+          <h2>照片上传</h2>
+          <p><b>照片上传</b>区块让顾客在加入购物袋前为商品附上照片，照片会随订单一起提交。</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>设置</th><th>作用</th></tr></thead>
+          <tbody>
+          <tr><td>照片数量</td><td>顾客最多可添加几张照片。</td></tr>
+          <tr><td>至少上传一张照片</td><td>没有照片时不能加入购物袋。</td></tr>
+          <tr><td>最大文件大小</td><td>超过大小的文件会被拒绝并提示。</td></tr>
+          <tr><td>订单中显示的名称</td><td>订单中显示为例如“Pet photo 1”“Pet photo 2”。</td></tr>
+          <tr><td>隐藏快捷结账按钮</td><td>立即购买、Shop Pay 和 PayPal 按钮会跳过已上传的照片，请保持开启。</td></tr>
+          </tbody>
+          </table></div>
+        </section>
+
+        <section id="fields">
+          <h2>商品字段</h2>
+          <p>除了<a href="../../../zh/docs/#fields">通用商品字段</a>，PawPal 还读取：</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>命名空间与键</th><th>类型</th><th>显示为</th></tr></thead>
+          <tbody>
+          <tr><td><code>pet.production_time</code></td><td>单行文本</td><td>制作时间，例如“Made in about one business day”，显示在<b>商品详情</b>区块中</td></tr>
+          </tbody>
+          </table></div>
+          <p><b>商品详情</b>区块还会显示材质和尺寸，标签文字可修改。对于画作和画框，<b>尺寸指南</b>区块可以把各尺寸按比例画在墙上展示。</p>
+        </section>
+
+        <section id="faq">
+          <h2>常见问题</h2>
+          <h3>画廊或标签页中缺少某个风格。</h3>
+          <p>检查商品的风格选项是否有这个值，以及区块中的<b>对应的变体选项</b>或<b>以卡片显示的选项</b>是否指向正确的选项。</p>
+          <h3>订单里没有上传的照片。</h3>
+          <p>请保持<b>隐藏快捷结账按钮</b>开启：快捷结账会跳过照片。</p>
+          <p>其他问题？<a href="../../../zh/support/?theme=pawpal">提交支持请求</a>。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© YIGESTUDIO</span>
+    <span><a href="../../../zh/docs/">全部文档</a> · <a href="../../../zh/support/">支持</a> · <a href="https://x.com/yigestudio" target="_blank" rel="noopener">X @yigestudio</a></span>
+  </footer>
+</body>
+</html>

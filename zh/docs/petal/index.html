@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Petal 指南 — YIGESTUDIO 主题</title>
+  <meta name="description" content="设置 YIGESTUDIO 美妆主题 Petal：电影感首屏、首页板块、美妆商品字段与常见问题。">
+  <meta property="og:title" content="Petal 指南 — YIGESTUDIO 主题">
+  <meta property="og:description" content="设置 YIGESTUDIO 美妆主题 Petal：电影感首屏、首页板块、美妆商品字段与常见问题。">
+  <meta property="og:image" content="../../../shots/petal-cover.webp">
+  <link rel="alternate" hreflang="en" href="https://0xxscope.github.io/profilepublic/docs/petal/">
+  <link rel="alternate" hreflang="zh-CN" href="https://0xxscope.github.io/profilepublic/zh/docs/petal/">
+  <meta name="theme-color" content="#E4E1D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fafaf8'/%3E%3Cg fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='miter'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../../../assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="../../../assets/pages-BqPkSBi7.js"></script>
+  <link rel="stylesheet" crossorigin href="../../../assets/pages-CBiBiqNF.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar">
+    <a class="logo" href="../../../zh/" aria-label="YIGESTUDIO 首页">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38"/></svg>
+      <span>YIGE<b>STUDIO</b></span>
+    </a>
+    <nav aria-label="Site"><a href="../../../zh/">作品</a><a href="../../../zh/docs/" aria-current="page">文档</a><a href="../../../zh/support/?theme=petal">支持</a><a class="lang" href="../../../docs/petal/" hreflang="en" lang="en">EN</a></nav>
+  </header>
+
+  <main id="main">
+    <div class="head">
+      <p class="kicker"><b>●</b> 文档 › Petal</p>
+      <h1 class="title">Petal，<em>为美妆而生</em></h1>
+      <p class="lede">为彩妆、香氛和身体护理打造的主题：电影感拱形首屏、柔和的腮红色调，商品页直接从商品数据展示色号、质地、成分和用法。</p>
+    </div>
+
+    <div class="page">
+      <aside class="toc" aria-label="本页内容">
+        <p>本页内容</p>
+        <ol>
+          <li><a href="#setup">第一步</a></li>
+          <li><a href="#hero">电影感首屏</a></li>
+          <li><a href="#homepage">首页板块</a></li>
+          <li><a href="#fields">商品字段</a></li>
+          <li><a href="#product">商品页</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ol>
+      </aside>
+
+      <div class="doc">
+        <section id="setup">
+          <h2>第一步</h2>
+          <p>先阅读<a href="../../../zh/docs/">快速上手</a>，了解安装、配色和目录菜单。然后针对 Petal：</p>
+          <ol>
+          <li><b>目录：</b>在 <span class="path">主题设置 › 商品目录</span> 中选择分类菜单和全部商品系列。<b>Shop by category</b>（按分类选购）板块和页头菜单会据此自动填充。</li>
+          <li><b>商品字段：</b>创建下方的美妆字段，商品页才能显示质地、遮瑕度、规格、用法和成分。</li>
+          <li><b>首页：</b>为首屏幻灯片选择商品，再为商品网格的标签页和滚动字幕选择系列。</li>
+          </ol>
+        </section>
+
+        <section id="hero">
+          <h2>电影感首屏</h2>
+          <p>在编辑器中名为 <b>Hero (cinematic)</b>。两行大标题环绕着一个拱形画框。在电脑上，访客向下滚动时，拱形会展开铺满屏幕，并显示当前商品的名称、价格和按钮。在手机上，以及对关闭了动效的访客，它是安静的纵向排列：标题、文字、按钮，然后是带商品卡片的拱形。</p>
+          <h3>幻灯片</h3>
+          <p>最多添加五个 <b>Slide</b>（幻灯片）区块；两个及以上时会在拱形中交替淡入。</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>设置</th><th>作用</th></tr></thead>
+          <tbody>
+          <tr><td>Product（商品）</td><td>它的图片填满拱形，并显示商品卡片和展开后的说明文字。</td></tr>
+          <tr><td>Product picture number（商品图片序号）</td><td>使用商品的第几张图片（1 = 第一张）。</td></tr>
+          <tr><td>Image（图片）</td><td>用你自己的图片代替商品图片。</td></tr>
+          <tr><td>Video（视频）</td><td>该幻灯片显示时静音循环播放。</td></tr>
+          <tr><td>Label（标签）</td><td>说明文字上方的小字，默认为商品名称。</td></tr>
+          <tr><td>Show product card（显示商品卡片）</td><td>拱形底部的名称、价格和色号卡片。</td></tr>
+          </tbody>
+          </table></div>
+          <h3>板块设置</h3>
+          <ul>
+          <li><b>Heading, first / second line</b>（标题第一行、第二行）：斜体文字会使用强调色。</li>
+          <li><b>Open the arch on scroll</b>（滚动时展开拱形）：电脑上的展开效果，关闭后首屏保持静止。</li>
+          <li><b>Caption button</b>（说明按钮）：展开后图片上的按钮，链接到该幻灯片的商品。</li>
+          <li><b>Hand-drawn doodle</b>（手绘涂鸦）：星光、爱心、漩涡或波浪，在拱形旁一笔一笔画出；也可以不用。</li>
+          <li><b>Seconds per slide</b>（每张幻灯片秒数）：3 到 10 秒。</li>
+          </ul>
+          <div class="note"><p>拱形展开后图片会铺满整个屏幕。为保证清晰，请使用宽度至少 2000 像素的图片；主体居中的横幅<b>图片</b>效果最好，因为拱形显示的是画面中央。</p></div>
+        </section>
+
+        <section id="homepage">
+          <h2>首页板块</h2>
+          <div class="table-wrap"><table>
+          <thead><tr><th>板块</th><th>内容</th></tr></thead>
+          <tbody>
+          <tr><td><b>Marquee</b>（滚动字幕）</td><td>一行缓慢移动的分类文字，配小椭圆图片。每个 <b>Word</b> 区块可选一个系列（名称、链接和图片），也可自填文字、链接和图片。鼠标悬停时暂停。</td></tr>
+          <tr><td><b>Shop by category</b>（按分类选购）</td><td>带编号的高拱形。没有区块时显示目录菜单的顶层；添加 <b>Category</b> 区块可自行挑选。</td></tr>
+          <tr><td><b>商品网格</b></td><td>每个<b>系列</b>区块一个标签页（例如畅销、腮红、唇部），带“查看全部”链接。</td></tr>
+          <tr><td><b>Statement</b>（宣言）</td><td>一句大字，滚动进入视野时逐字点亮，配两张漂浮图片和一圈旋转文字。斜体文字使用强调色。</td></tr>
+          <tr><td><b>图文专题</b></td><td>一到三张大图，每张配说明和链接。</td></tr>
+          <tr><td><b>信息条</b></td><td>最多四条带编号的简短提示和链接。</td></tr>
+          <tr><td><b>邮件订阅</b></td><td>页面内的订阅表单；另见<a href="../../../zh/docs/#popup">订阅弹窗</a>。</td></tr>
+          </tbody>
+          </table></div>
+          <p><b>添加板块</b>列表中的其他板块（富文本、图文、常见问题、系列列表、精选系列等）可用于任何页面。</p>
+        </section>
+
+        <section id="fields">
+          <h2>商品字段</h2>
+          <p>除了<a href="../../../zh/docs/#fields">通用商品字段</a>，Petal 还读取以下美妆字段。请在 <span class="path">设置 › 自定义数据 › 产品 › 添加定义</span> 中按下表的命名空间和键逐一创建，再在每个商品中填写。留空的字段不会显示。</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>命名空间与键</th><th>类型</th><th>显示为</th></tr></thead>
+          <tbody>
+          <tr><td><code>beauty.finish</code></td><td>单行文本</td><td>质地，例如 Matte、Natural、Dewy、Satin</td></tr>
+          <tr><td><code>beauty.coverage</code></td><td>单行文本</td><td>遮瑕度，例如 Sheer、Medium、Buildable</td></tr>
+          <tr><td><code>beauty.size</code></td><td>单行文本</td><td>包装上的规格，例如 7.5 mL / 0.25 fl oz</td></tr>
+          <tr><td><code>beauty.how_to_use</code></td><td>多行文本</td><td>用法：编号步骤，每行一步</td></tr>
+          <tr><td><code>beauty.key_ingredients</code></td><td>单行文本列表</td><td>核心成分：每条写成“名称: 作用”</td></tr>
+          <tr><td><code>beauty.scent_notes</code></td><td>单行文本列表</td><td>香调，例如“Top: pear nectar”</td></tr>
+          <tr><td><code>beauty.ingredients</code></td><td>多行文本</td><td>完整成分表</td></tr>
+          <tr><td><code>beauty.pairs_with</code></td><td>商品引用列表</td><td>搭配推荐：最多三件商品</td></tr>
+          </tbody>
+          </table></div>
+          <p>在商品页上，它们来自两个可自由摆放的区块：<b>Beauty facts</b>（质地、遮瑕度和规格以小标签显示）和 <b>Beauty details</b>（用法、成分和香调以可展开的段落显示，之后是“搭配推荐”）。</p>
+        </section>
+
+        <section id="product">
+          <h2>商品页</h2>
+          <ul>
+          <li><b>色号：</b>把商品的第一个选项命名为 <b>Shade</b>、<b>Color</b> 或 <b>Colour</b>。如果选项值关联了 Shopify 的颜色样本（在商品的选项设置中），卡片会为每个色号显示一个色点，否则显示色号数量。</li>
+          <li><b>图片：</b>第一张是卡片图片；鼠标悬停在卡片上时显示第二张（可在 <span class="path">主题设置 › 商品卡片</span> 中关闭）。</li>
+          <li><b>快速加购：</b>顾客可以直接从商品卡片加入购物袋，在 <span class="path">主题设置 › 商品卡片</span> 中开关。</li>
+          <li><b>购物车：</b>滑出的购物车抽屉（附带你所选系列中的推荐商品），或购物车页面（<span class="path">主题设置 › 购物车</span>）。</li>
+          </ul>
+        </section>
+
+        <section id="faq">
+          <h2>常见问题</h2>
+          <h3>手机上滚动时首屏不会展开。</h3>
+          <p>这是有意的设计：在手机上，以及对在设备中开启了“减少动态效果”的访客，首屏是静态纵向排列，加载快、易阅读。</p>
+          <h3>Shop by category（按分类选购）是空的。</h3>
+          <p>在 <span class="path">主题设置 › 商品目录</span> 中选择分类菜单，或在该板块中添加 <b>Category</b> 区块。</p>
+          <h3>某个商品字段没有显示。</h3>
+          <p>检查字段定义的命名空间和键是否与表格完全一致（例如 <code>beauty.finish</code>），以及该商品是否填写了内容。</p>
+          <h3>看不到订阅弹窗。</h3>
+          <p>它不会在购物车和账户页面弹出，关闭后在该浏览器上会隔几天才再出现。用浏览器的无痕窗口打开店铺即可再次看到；在主题编辑器中选中它时也会打开。</p>
+          <p>其他问题？<a href="../../../zh/support/?theme=petal">提交支持请求</a>。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© YIGESTUDIO</span>
+    <span><a href="../../../zh/docs/">全部文档</a> · <a href="../../../zh/support/">支持</a> · <a href="https://x.com/yigestudio" target="_blank" rel="noopener">X @yigestudio</a></span>
+  </footer>
+</body>
+</html>

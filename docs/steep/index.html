@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Steep guide — YIGESTUDIO themes</title>
+  <meta name="description" content="Set up Steep, the YIGESTUDIO tea theme: the quiet hero, tasting notes, the brewing guide and a brew guide per tea from product fields.">
+  <meta property="og:title" content="Steep guide — YIGESTUDIO themes">
+  <meta property="og:description" content="Set up Steep, the YIGESTUDIO tea theme: the quiet hero, tasting notes, the brewing guide and a brew guide per tea from product fields.">
+  <meta property="og:image" content="../../shots/steep-cover.webp">
+  <link rel="alternate" hreflang="en" href="https://0xxscope.github.io/profilepublic/docs/steep/">
+  <link rel="alternate" hreflang="zh-CN" href="https://0xxscope.github.io/profilepublic/zh/docs/steep/">
+  <meta name="theme-color" content="#E4E1D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fafaf8'/%3E%3Cg fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='miter'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../../assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="../../assets/pages-BqPkSBi7.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/pages-CBiBiqNF.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="logo" href="../../" aria-label="YIGESTUDIO home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38"/></svg>
+      <span>YIGE<b>STUDIO</b></span>
+    </a>
+    <nav aria-label="Site"><a href="../../">Work</a><a href="../../docs/" aria-current="page">Docs</a><a href="../../support/?theme=steep">Support</a><a class="lang" href="../../zh/docs/steep/" hreflang="zh-CN" lang="zh-CN">中文</a></nav>
+  </header>
+
+  <main id="main">
+    <div class="head">
+      <p class="kicker"><b>●</b> Docs › Steep</p>
+      <h1 class="title">Steep, <em>for tea</em></h1>
+      <p class="lede">A calm theme for tea: a rice-paper ground, ink text and an aged-gold accent, a serif for names, tasting notes on every card, and a brew guide for every tea.</p>
+    </div>
+
+    <div class="page">
+      <aside class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#setup">First steps</a></li>
+          <li><a href="#homepage">Homepage sections</a></li>
+          <li><a href="#fields">Product fields</a></li>
+          <li><a href="#faq">Questions</a></li>
+        </ol>
+      </aside>
+
+      <div class="doc">
+        <section id="setup">
+          <h2>First steps</h2>
+          <p>Start with <a href="../../docs/">Getting started</a> for installing, colours and the catalog menu. Then, for Steep:</p>
+          <ol>
+          <li><b>Product titles:</b> write them as <code>NAME | style</code>, e.g. <code>Moonlight White | white tea</code>. Steep shows the name as the title and the style as a small line under it.</li>
+          <li><b>Product fields:</b> tasting notes and the brew guide below.</li>
+          <li><b>Homepage:</b> the hero picture, the category scrollers and the brewing guide.</li>
+          </ol>
+        </section>
+
+        <section id="homepage">
+          <h2>Homepage sections</h2>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Section</th><th>What it shows</th></tr></thead>
+          <tbody>
+          <tr><td>Hero</td><td>A quiet opening: a label, a large serif heading, a line of text and two links on one side, one picture on the other (its own image or a product picture). <b>Picture on the left</b> swaps the sides.</td></tr>
+          <tr><td>Category scroller</td><td>A row of category pictures with names: a department of your catalog menu (<b>Group</b>) or collections you choose.</td></tr>
+          <tr><td>Product grid</td><td>One tab per <b>Tab</b> block (a collection each); cards show the tasting notes.</td></tr>
+          <tr><td>Brewing guide</td><td>Up to three <b>Way to brew</b> blocks side by side, each with its vessel and a row of numbers: leaf, water temperature and time.</td></tr>
+          <tr><td>Editorial pictures</td><td>One to three large pictures with a caption and a link each.</td></tr>
+          </tbody>
+          </table></div>
+        </section>
+
+        <section id="fields">
+          <h2>Product fields</h2>
+          <p>Besides the <a href="../../docs/#fields">common product fields</a>, Steep reads these tea fields. Create each one in <span class="path">Settings › Custom data › Products › Add definition</span> with exactly this namespace and key.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Namespace and key</th><th>Type</th><th>Shown as</th></tr></thead>
+          <tbody>
+          <tr><td><code>tea.tasting_notes</code></td><td>List of single line text</td><td>Three or so words for the cup, in order, e.g. White orchid, Sweet orange, Warm honey. On cards and the product page.</td></tr>
+          <tr><td><code>tea.brew</code></td><td>JSON</td><td>The brew guide on the product page, one entry per way to brew.</td></tr>
+          </tbody>
+          </table></div>
+          <h3>Origin and region</h3>
+          <p>Put origin facts in <code>specs.table</code> (shown as <b>Origin</b>). Its <b>Region</b> row also appears next to the tasting notes.</p>
+          <h3>Brew guide format</h3>
+          <p>Only <code>name</code> is required in each method; leave out what doesn't apply.</p>
+          <pre><code>{
+          "water": "Soft spring water",
+          "methods": [
+          { "name": "Gaiwan", "vessel": "100 ml gaiwan", "leaf": "5 g", "temp": "95 °C",
+          "time": "10 s, +5 s each infusion", "notes": ["Rinse the leaves first"] },
+          { "name": "Teapot", "leaf": "3 g", "water": "250 ml", "temp": "90 °C", "time": "3 min" }
+          ]
+          }</code></pre>
+          <p>On the product page these come from the <b>Tasting notes</b> and <b>Brew guide</b> blocks.</p>
+        </section>
+
+        <section id="faq">
+          <h2>Questions</h2>
+          <h3>The style line under the title is missing.</h3>
+          <p>Write the title as <code>NAME | style</code>, with a vertical bar between them.</p>
+          <h3>The brew guide doesn't show.</h3>
+          <p>The <code>tea.brew</code> value must be valid JSON with a <code>methods</code> list, as in the example above.</p>
+          <p>Something else? <a href="../../support/?theme=steep">Send us a support request</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© YIGESTUDIO</span>
+    <span><a href="../../docs/">All documentation</a> · <a href="../../support/">Support</a> · <a href="https://x.com/yigestudio" target="_blank" rel="noopener">X @yigestudio</a></span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lumen 指南 — YIGESTUDIO 主题</title>
+  <meta name="description" content="设置 YIGESTUDIO 灯具主题 Lumen：舞台首屏、卡片上的设计师，以及来自商品字段的光线、表面处理、安装和认证信息。">
+  <meta property="og:title" content="Lumen 指南 — YIGESTUDIO 主题">
+  <meta property="og:description" content="设置 YIGESTUDIO 灯具主题 Lumen：舞台首屏、卡片上的设计师，以及来自商品字段的光线、表面处理、安装和认证信息。">
+  <meta property="og:image" content="../../../shots/lumen-cover.webp">
+  <link rel="alternate" hreflang="en" href="https://0xxscope.github.io/profilepublic/docs/lumen/">
+  <link rel="alternate" hreflang="zh-CN" href="https://0xxscope.github.io/profilepublic/zh/docs/lumen/">
+  <meta name="theme-color" content="#E4E1D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fafaf8'/%3E%3Cg fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='miter'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../../../assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="../../../assets/pages-BqPkSBi7.js"></script>
+  <link rel="stylesheet" crossorigin href="../../../assets/pages-CBiBiqNF.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar">
+    <a class="logo" href="../../../zh/" aria-label="YIGESTUDIO 首页">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38"/></svg>
+      <span>YIGE<b>STUDIO</b></span>
+    </a>
+    <nav aria-label="Site"><a href="../../../zh/">作品</a><a href="../../../zh/docs/" aria-current="page">文档</a><a href="../../../zh/support/?theme=lumen">支持</a><a class="lang" href="../../../docs/lumen/" hreflang="en" lang="en">EN</a></nav>
+  </header>
+
+  <main id="main">
+    <div class="head">
+      <p class="kicker"><b>●</b> 文档 › Lumen</p>
+      <h1 class="title">Lumen，<em>为灯具而生</em></h1>
+      <p class="lede">为灯具打造的安静主题：灯具以抠图形式立在柔和的展台上，悬停显示实景图，轻盈的几何无衬线大字，商品页讲清光线、表面处理和安装方式。</p>
+    </div>
+
+    <div class="page">
+      <aside class="toc" aria-label="本页内容">
+        <p>本页内容</p>
+        <ol>
+          <li><a href="#setup">第一步</a></li>
+          <li><a href="#stage">舞台</a></li>
+          <li><a href="#homepage">首页板块</a></li>
+          <li><a href="#fields">商品字段</a></li>
+          <li><a href="#pictures">商品图片</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ol>
+      </aside>
+
+      <div class="doc">
+        <section id="setup">
+          <h2>第一步</h2>
+          <p>先阅读<a href="../../../zh/docs/">快速上手</a>，了解安装、配色和目录菜单。然后针对 Lumen：</p>
+          <ol>
+          <li><b>图片：</b>每盏灯的第一张图用正方形抠图，实景图放在后面（见下文）。</li>
+          <li><b>商品字段：</b>创建灯具字段，尤其是 <code>lighting.designer</code>。</li>
+          <li><b>首页：</b>为<b>舞台</b>幻灯片选择灯具，再为分类横滑和商品网格选择系列。</li>
+          </ol>
+        </section>
+
+        <section id="stage">
+          <h2>舞台</h2>
+          <p>暖色底面上有细细的结构线，中央立着一张窄图，灯具名称以超大细体大写字母横贯其上，括号里是类型：<i>PH 5 (Pendant)</i>。有多张幻灯片时会自动切换，底部的数字可选择幻灯片。</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>幻灯片设置</th><th>作用</th></tr></thead>
+          <tbody>
+          <tr><td>产品</td><td>灯具本身：图片、标题和链接。</td></tr>
+          <tr><td>产品图片序号</td><td>显示它的第几张图片。</td></tr>
+          <tr><td>图片（代替产品图片）</td><td>用你自己的图片代替商品图片。</td></tr>
+          <tr><td>名称（默认产品标题）</td><td>默认为商品标题。</td></tr>
+          <tr><td>括号里的类型（默认产品类型）</td><td>默认为商品类型，例如 Pendant。</td></tr>
+          <tr><td>链接（默认产品页）</td><td>默认为该商品。</td></tr>
+          </tbody>
+          </table></div>
+          <p>板块设置可调整高度、图片宽度和每张停留秒数，另有小标签、文字和链接。</p>
+        </section>
+
+        <section id="homepage">
+          <h2>首页板块</h2>
+          <div class="table-wrap"><table>
+          <thead><tr><th>板块</th><th>内容</th></tr></thead>
+          <tbody>
+          <tr><td><b>分类横滑</b></td><td>一排带名称的分类图片：目录菜单中的一个大类（<b>分组</b>），或自选的系列。</td></tr>
+          <tr><td><b>商品网格</b></td><td>每个<b>标签</b>区块（各对应一个系列）一个标签页，卡片上在名称上方显示设计师。</td></tr>
+          <tr><td><b>舞台</b></td><td>可在页面下方再用一次，作为第二个焦点。</td></tr>
+          </tbody>
+          </table></div>
+        </section>
+
+        <section id="fields">
+          <h2>商品字段</h2>
+          <p>除了<a href="../../../zh/docs/#fields">通用商品字段</a>（Lumen 显示 <code>specs.table</code> 和 <code>specs.materials</code>），Lumen 还读取以下灯具字段。请在 <span class="path">设置 › 自定义数据 › 产品 › 添加定义</span> 中按下表的命名空间和键创建。</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>命名空间与键</th><th>类型</th><th>显示为</th></tr></thead>
+          <tbody>
+          <tr><td><code>lighting.designer</code></td><td>单行文本</td><td>设计师，显示在名称上方和商品卡片上</td></tr>
+          <tr><td><code>lighting.light</code></td><td>多行文本</td><td>光线：照射方向、眩光、漫射</td></tr>
+          <tr><td><code>lighting.finishes</code></td><td>多行文本</td><td>表面处理及其工艺</td></tr>
+          <tr><td><code>lighting.installation</code></td><td>多行文本</td><td>安装：电线、插头、开关、吸顶盘、安装方式</td></tr>
+          <tr><td><code>lighting.rating</code></td><td>单行文本</td><td>认证与使用环境等级，例如 Damp location</td></tr>
+          </tbody>
+          </table></div>
+          <p>在商品页上，光线、表面处理、安装和认证由<b>灯具信息</b>区块以可展开的段落显示。</p>
+          <div class="note"><p>若存在与设计师同名的系列，设计师名称会变成链接：“Poul Henningsen”会链接到 handle 为 <code>poul-henningsen</code> 且有商品的系列。</p></div>
+        </section>
+
+        <section id="pictures">
+          <h2>商品图片</h2>
+          <ul>
+          <li><b>正方形图片</b>被视为抠图，显示在灰色展台上：请使用白底或透明底拍摄的灯具。</li>
+          <li><b>非正方形图片</b>被视为实景图：满版显示，第一张会作为卡片的悬停图片。</li>
+          </ul>
+        </section>
+
+        <section id="faq">
+          <h2>常见问题</h2>
+          <h3>设计师名称不是链接。</h3>
+          <p>创建一个与设计师名称完全相同的系列（handle 随名称生成），并放入其商品。</p>
+          <h3>实景图在灰色展台上显示得很小。</h3>
+          <p>它是正方形，因此被当作抠图。请把实景图裁成横向或纵向比例。</p>
+          <p>其他问题？<a href="../../../zh/support/?theme=lumen">提交支持请求</a>。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© YIGESTUDIO</span>
+    <span><a href="../../../zh/docs/">全部文档</a> · <a href="../../../zh/support/">支持</a> · <a href="https://x.com/yigestudio" target="_blank" rel="noopener">X @yigestudio</a></span>
+  </footer>
+</body>
+</html>
