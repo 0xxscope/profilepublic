@@ -13,13 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="../assets/v4-CZFS5_qp.js"></script>
+  <script type="module" crossorigin src="../assets/v4-Boz31YXq.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/data-BeW0QzFU.js">
-  <link rel="stylesheet" crossorigin href="../assets/v4-BCKO7zsF.css">
+  <link rel="stylesheet" crossorigin href="../assets/v4-DMvN3Qvu.css">
 </head>
 <body>
-  <!-- Ink: drops spread over sand to cover the page, and draw back to reveal it -->
-  <canvas class="inkfx" data-inkfx aria-hidden="true"></canvas>
 
   <!-- Loader: the mark draws itself, then you choose a language to enter -->
   <div class="loader" data-loader>
@@ -69,6 +67,7 @@
 
   <main id="top">
     <!-- Hero: the name written in bundles of raked lines; it draws in, and winds back as you scroll -->
+    <div class="hero-wrap" data-hero-wrap>
     <section class="hero" data-hero aria-labelledby="HeroTitle">
       <svg class="hero__bg" data-meander viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
       <h1 class="visually-hidden" id="HeroTitle">YIGESTUDIO</h1>
@@ -87,7 +86,9 @@
         <p class="label wide" data-now>(now)</p>
         <p class="ticker"><span data-ticker></span></p>
       </div>
+      <canvas class="hero__ink" data-hero-ink aria-hidden="true"></canvas>
     </section>
+    </div>
 
     <!-- Concept: ink-wash dark -->
     <section class="concept" id="concept" data-dark>
