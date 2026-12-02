@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Theme support — YIGESTUDIO</title>
+  <meta name="description" content="Support for YIGESTUDIO Shopify themes: send a question or report a problem with Petal, Loom, Lumen, Field, Steep or PawPal.">
+  <meta property="og:title" content="Theme support — YIGESTUDIO">
+  <meta property="og:description" content="Questions and problem reports for YIGESTUDIO Shopify themes.">
+  <meta name="theme-color" content="#E4E1D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fafaf8'/%3E%3Cg fill='none' stroke='%23111' stroke-width='3' stroke-linejoin='miter'%3E%3Crect x='15' y='15' width='34' height='34'/%3E%3Cpath d='M23.2 15 32 29.5 40.8 15M32 29.5V49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="../assets/pages-C_sYdl8A.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/pages-bMYRWFLy.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="logo" href="../" aria-label="YIGESTUDIO home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36"/><path d="M10.6 2 20 17.4 29.4 2M20 17.4V38"/></svg>
+      <span>YIGE<b>STUDIO</b></span>
+    </a>
+    <nav aria-label="Site"><a href="../">Work</a><a href="../docs/">Docs</a><a href="./" aria-current="page">Support</a></nav>
+  </header>
+
+  <main id="main">
+    <div class="head">
+      <p class="kicker"><b>●</b> Theme support</p>
+      <h1 class="title">How can we <em>help?</em></h1>
+      <p class="lede">For stores using a YIGESTUDIO theme: questions about setting it up, something not working as it should, or what the theme can and can't do.</p>
+    </div>
+
+    <div class="page">
+      <aside class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#before">Before you write</a></li>
+          <li><a href="#form">Send a request</a></li>
+          <li><a href="#covers">What support covers</a></li>
+        </ol>
+      </aside>
+
+      <div class="doc">
+        <section id="before">
+          <h2>Before you write</h2>
+          <p>Many answers are already in the documentation: installing a theme, colour schemes and fonts, the catalog menu, each homepage section, product fields and the sign-up popup.</p>
+          <div class="cards">
+            <a class="card" href="../docs/"><span class="tag">Docs</span><b>Getting started</b><span>Install, the theme editor and the settings every theme shares.</span></a>
+            <a class="card" href="../docs/petal/"><span class="tag">Docs</span><b>Petal guide</b><span>Sections, product fields and answers for the beauty theme.</span></a>
+          </div>
+        </section>
+
+        <section id="form">
+          <h2>Send a request</h2>
+          <p>Tell us which theme and store it's about and what you see. A link to a screenshot or a short screen recording helps us understand it quickly.</p>
+
+          <form class="form" data-support-form novalidate>
+            <p class="note" data-unconnected hidden>This form isn't connected yet. Until it is, please message us on X at <a href="https://x.com/yigestudio" target="_blank" rel="noopener">@yigestudio</a>.</p>
+            <div class="row">
+              <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+              <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="f-store">Store address</label>
+                <input id="f-store" name="store" inputmode="url" placeholder="your-store.myshopify.com" required>
+                <small>Your .myshopify.com address, found in Settings › Domains.</small>
+              </div>
+              <div class="field">
+                <label for="f-theme">Theme</label>
+                <select id="f-theme" name="theme" required>
+                  <option value="">Choose a theme</option>
+                  <option value="petal">Petal</option>
+                  <option value="loom">Loom</option>
+                  <option value="lumen">Lumen</option>
+                  <option value="field">Field</option>
+                  <option value="steep">Steep</option>
+                  <option value="pawpal">PawPal</option>
+                  <option value="other">Other / not sure</option>
+                </select>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="f-topic">Topic</label>
+                <select id="f-topic" name="topic" required>
+                  <option value="">Choose a topic</option>
+                  <option value="setup">Setting up the theme</option>
+                  <option value="bug">Something isn't working</option>
+                  <option value="question">A question about a feature</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-version">Theme version <i>(optional)</i></label>
+                <input id="f-version" name="version" placeholder="e.g. 1.2.0">
+                <small>Online Store › Themes › the theme's name.</small>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-page">Page where it happens <i>(optional)</i></label>
+              <input id="f-page" name="page" inputmode="url" placeholder="https://your-store.com/products/…">
+            </div>
+            <div class="field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" required placeholder="What did you do, what did you expect, and what happened instead?"></textarea>
+            </div>
+            <div class="field">
+              <label for="f-shot">Screenshot or recording link <i>(optional)</i></label>
+              <input id="f-shot" name="screenshot" inputmode="url" placeholder="A link from Google Drive, Dropbox, Loom…">
+            </div>
+            <div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+            <input type="hidden" name="_subject" value="Theme support request">
+            <button class="submit" type="submit">Send request <span aria-hidden="true">→</span></button>
+            <p class="status" data-status role="status" hidden></p>
+          </form>
+
+          <div class="done" data-support-done hidden tabindex="-1">
+            <h3>Thanks, we have it.</h3>
+            <p>We'll answer at the email address you gave. If you think of something to add, send another request and mention the first one.</p>
+          </div>
+        </section>
+
+        <section id="covers">
+          <h2>What support covers</h2>
+          <h3>Included</h3>
+          <ul>
+            <li>Help with installing the theme and with its settings and sections.</li>
+            <li>Problems in the theme's own features, which we investigate and fix in a theme update.</li>
+            <li>Questions about what the theme can do and how to set a feature up.</li>
+          </ul>
+          <h3>Not included</h3>
+          <ul>
+            <li>Custom design or code changes. These are custom work; mention it in your request and we can discuss it separately.</li>
+            <li>Problems caused by third-party apps or by edits to the theme's code. We'll tell you if that's what we find.</li>
+            <li>Store setup outside the theme, such as payments, shipping, domains or apps.</li>
+          </ul>
+          <div class="note"><p>We answer in English or Chinese, Monday to Friday.</p></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© YIGESTUDIO</span>
+    <span><a href="../docs/">Documentation</a> · <a href="https://x.com/yigestudio" target="_blank" rel="noopener">X @yigestudio</a></span>
+  </footer>
+</body>
+</html>
