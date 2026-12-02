@@ -13,13 +13,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="../assets/v4-Buo30sq2.js"></script>
+  <script type="module" crossorigin src="../assets/v4-CZFS5_qp.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/data-BeW0QzFU.js">
-  <link rel="stylesheet" crossorigin href="../assets/v4-BYj7-Lqr.css">
+  <link rel="stylesheet" crossorigin href="../assets/v4-BCKO7zsF.css">
 </head>
 <body>
-  <!-- Eight strips: the loader's exit, the menu and the way out to other versions -->
-  <div class="wipe" data-wipe aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <!-- Ink: drops spread over sand to cover the page, and draw back to reveal it -->
+  <canvas class="inkfx" data-inkfx aria-hidden="true"></canvas>
 
   <!-- Loader: the mark draws itself, then you choose a language to enter -->
   <div class="loader" data-loader>
@@ -68,21 +68,25 @@
   </div>
 
   <main id="top">
-    <!-- Garden: the themes are stones on raked sand -->
-    <section class="garden" data-garden aria-labelledby="HeroTitle">
-      <canvas class="garden__sand" data-sand aria-hidden="true"></canvas>
-      <ul class="garden__stones" data-stones></ul>
-      <div class="garden__copy">
-        <p class="label wide"><span class="dot" aria-hidden="true"></span><span data-i18n="hero_eyebrow">Shopify themes · Custom websites</span></p>
-        <h1 class="garden__title" id="HeroTitle" data-split data-i18n="hero_title"></h1>
-        <p class="garden__sub" data-i18n="hero_sub"></p>
-        <p class="garden__alt" data-alt="hero_sub"></p>
+    <!-- Hero: the name written in bundles of raked lines; it draws in, and winds back as you scroll -->
+    <section class="hero" data-hero aria-labelledby="HeroTitle">
+      <svg class="hero__bg" data-meander viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <h1 class="visually-hidden" id="HeroTitle">YIGESTUDIO</h1>
+      <div class="hero__mark"><svg data-wordmark aria-hidden="true"></svg></div>
+      <div class="hero__pill">
+        <p class="hero__cap wide" aria-hidden="true">YIGESTUDIO</p>
+        <button class="hero__reel" type="button" data-reel data-cursor-text="View" aria-label="Open the theme shown"></button>
+        <p class="hero__cap wide" data-reel-name aria-live="polite"></p>
       </div>
-      <div class="garden__now">
+      <div class="hero__copy">
+        <p class="hero__tag" data-i18n="hero_title"></p>
+        <p class="hero__sub" data-i18n="hero_sub"></p>
+        <p class="hero__alt" data-alt="hero_sub"></p>
+      </div>
+      <div class="hero__now">
         <p class="label wide" data-now>(now)</p>
         <p class="ticker"><span data-ticker></span></p>
       </div>
-      <a class="garden__scroll wide" href="#concept" aria-label="Scroll"><span>Scroll</span><i aria-hidden="true"></i></a>
     </section>
 
     <!-- Concept: ink-wash dark -->
@@ -101,13 +105,19 @@
       </div>
     </section>
 
-    <!-- Work index -->
-    <section class="index" id="work" aria-labelledby="WorkTitle">
-      <div class="sec-head">
-        <h2 class="label wide" id="WorkTitle"><span class="dot" aria-hidden="true"></span><span data-i18n="nav_work">Work</span></h2>
-        <p class="sec-head__big" data-split data-i18n="work_title"></p>
-        <p class="sec-head__count wide" data-count></p>
+    <!-- Work: the themes are stones on raked sand -->
+    <section class="garden" id="work" data-garden aria-labelledby="WorkTitle">
+      <canvas class="garden__sand" data-sand aria-hidden="true"></canvas>
+      <ul class="garden__stones" data-stones></ul>
+      <div class="garden__copy">
+        <h2 class="label wide" id="WorkTitle"><span class="dot" aria-hidden="true"></span><span data-i18n="nav_work">Work</span> <span data-count></span></h2>
+        <p class="garden__title" data-split data-i18n="work_title"></p>
+        <p class="garden__sub" data-i18n="garden_sub"></p>
       </div>
+    </section>
+
+    <!-- Work index -->
+    <section class="index" aria-label="Work index">
       <div class="table" role="list" data-table></div>
       <p class="index__note" data-i18n="note"></p>
       <div class="peek" data-peek aria-hidden="true"><img alt="" data-peek-img></div>
