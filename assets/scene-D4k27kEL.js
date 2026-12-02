@@ -1,4 +1,4 @@
-import{M as X,O as Ge,B as ze,F as Ce,S,U as J,V as x,W as Y,H as Z,N as Ve,T as He,C as z,a as f,A as Re,b as Qe,R as ke,c as We,d as je,L as qe,e as Ke,f as Xe,g as Fe,h as Ye,i as Ze,j as $e,k as Je,l as et,m as tt,P as st,n as it,o as rt,p as at,q as ue,r as ot,s as ye,t as he,u as nt,v as Se,w as lt,G as Pe,x as ut,y as ht,z as ct}from"./RoomEnvironment-DnqKfhx5.js";const $={name:"CopyShader",uniforms:{tDiffuse:{value:null},opacity:{value:1}},vertexShader:`
+import{M as X,O as Ge,B as ze,F as Ce,S,U as J,V as x,W as Y,H as Z,N as Ve,T as He,C as z,a as f,A as Re,b as Qe,R as ke,c as We,d as je,L as qe,e as Ke,f as Xe,g as Fe,h as Ye,i as Ze,j as $e,k as Je,l as et,m as tt,P as st,n as it,o as rt,p as at,q as ue,r as ot,s as ye,t as he,u as nt,v as Se,w as lt,G as Pe,x as ut,y as ht,z as ct}from"./RoomEnvironment-ZXsEve8q.js";const $={name:"CopyShader",uniforms:{tDiffuse:{value:null},opacity:{value:1}},vertexShader:`
 
 		varying vec2 vUv;
 

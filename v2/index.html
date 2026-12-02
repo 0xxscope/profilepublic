@@ -13,10 +13,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="../assets/v2-ejan8bkV.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/data-BeW0QzFU.js">
-  <link rel="modulepreload" crossorigin href="../assets/preload-helper-C1FmrZbK.js">
-  <link rel="stylesheet" crossorigin href="../assets/v2-B3q6R2Gu.css">
+  <script type="module" crossorigin src="../assets/v2-TMEtX7T3.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/data-DcbJmrhv.js">
+  <link rel="stylesheet" crossorigin href="../assets/v2-BL1QTFsj.css">
 </head>
 <body class="is-loading" data-nav="light">
   <canvas class="stage" data-stage aria-hidden="true"></canvas>
@@ -38,7 +37,7 @@
     </a>
     <p class="top__now" data-now aria-hidden="true"></p>
     <div class="top__right">
-      <nav class="vers" aria-label="Site version"><a href="../" title="V1 · Classic">V1</a><a href="./" aria-current="page" title="V2 · Editions">V2</a><a href="../v3/" title="V3 · Bento">V3</a></nav>
+      <a class="top__link" href="../" data-i18n="classic">Classic version</a>
       <button class="lang" type="button" data-lang-toggle aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="zh">中</span></button>
       <a class="top__cta" href="https://x.com/yigestudio" target="_blank" rel="noopener" data-i18n="nav_contact">Contact</a>
     </div>
@@ -53,6 +52,19 @@
     <span class="peek__label"><i data-i18n="next">Next</i> <b data-peek-name></b></span>
     <span class="peek__bar"><i data-peek-bar></i></span>
   </a>
+
+  <div class="sheet" data-sheet hidden role="dialog" aria-modal="true" aria-labelledby="SheetTitle">
+    <div class="sheet__backdrop" data-sheet-backdrop></div>
+    <div class="sheet__paper" data-sheet-paper>
+      <svg class="tear tear--top" data-tear="top" data-seed="61"></svg>
+      <div class="sheet__bar">
+        <button type="button" class="sheet__nav" data-sheet-prev aria-label="Previous">‹</button>
+        <button type="button" class="sheet__nav" data-sheet-next aria-label="Next">›</button>
+        <button type="button" class="sheet__close" data-sheet-close aria-label="Close">×</button>
+      </div>
+      <div class="sheet__body" data-sheet-body></div>
+    </div>
+  </div>
 
 </body>
 </html>
